@@ -24,33 +24,6 @@
     });
   });
 
-  var themeTabs = document.querySelectorAll('[data-component="theme-tabs"]');
-  Array.prototype.forEach.call(themeTabs, function (wrapper) {
-    var buttons = wrapper.querySelectorAll('[data-theme]');
-    var panels = wrapper.querySelectorAll('[data-theme-panel]');
-
-    function activate(theme) {
-      Array.prototype.forEach.call(buttons, function (btn) {
-        btn.classList.toggle('active', btn.getAttribute('data-theme') === theme);
-      });
-      Array.prototype.forEach.call(panels, function (panel) {
-        panel.classList.toggle('active', panel.getAttribute('data-theme-panel') === theme);
-      });
-    }
-
-    Array.prototype.forEach.call(buttons, function (btn) {
-      btn.addEventListener('click', function () {
-        activate(btn.getAttribute('data-theme'));
-      });
-    });
-
-    var initial = wrapper.querySelector('[data-theme].active');
-    if (initial) {
-      activate(initial.getAttribute('data-theme'));
-    } else if (buttons[0]) {
-      activate(buttons[0].getAttribute('data-theme'));
-    }
-  });
 })();
 
 // Scroll entrance animations

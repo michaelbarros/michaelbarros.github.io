@@ -1,0 +1,8 @@
+exclude:
+  - WEBSITE_UPDATE_REPORT.md
+  - WEBSITE_FACT_CHECK.md
+  - README.md
+  - package.json
+  - package-lock.json
+  - gulpfile.js
+  - scss

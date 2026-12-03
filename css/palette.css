@@ -1,0 +1,150 @@
+/* The Restless Architect · shared by the current and archived pages. */
+:root {
+  --color-navy: #172B3A;
+  --color-petrol: #205B57;
+  --color-accent: #8B303E;
+  --color-gold: #C29849;
+  --color-text: #34363C;
+  --color-ivory: #E5DFD2;
+
+  /* Paper surfaces graduate from full ivory to successively lighter tints. */
+  --bg-surface-alt: var(--color-ivory);
+  --bg-body: #efebe2;
+  --bg-surface: #f5f2ec;
+  --bg-card: #faf8f4;
+  --color-muted: #4e4f52;
+  --color-accent-hover: #652832;
+  --color-tint: #e2e9e4;
+  --color-border: #c7c2b7;
+  --color-on-navy: var(--color-ivory);
+  --shadow-soft: 0 4px 16px rgba(23, 43, 58, 0.07);
+}
+
+::selection {
+  color: var(--color-ivory);
+  background: var(--color-accent);
+}
+
+/* The legacy navigation changes class on scroll. Keep both states legible. */
+#mainNav,
+#mainNav.navbar-shrink,
+#mainNav.navbar-scrolled {
+  background: var(--color-navy);
+  border-bottom-color: var(--color-gold);
+}
+
+#mainNav .navbar-brand,
+#mainNav.navbar-shrink .navbar-brand,
+#mainNav .navbar-toggler,
+#mainNav .navbar-nav > li.nav-item > a.nav-link,
+#mainNav .navbar-nav > li.nav-item > a.nav-link:focus,
+#mainNav.navbar-shrink .navbar-nav > li.nav-item > a.nav-link,
+#mainNav.navbar-shrink .navbar-nav > li.nav-item > a.nav-link:focus {
+  color: var(--color-on-navy);
+}
+
+#mainNav .navbar-toggler {
+  border-color: var(--color-gold);
+}
+
+#mainNav .navbar-nav > li.nav-item > a.nav-link.active,
+#mainNav .navbar-nav > li.nav-item > a.nav-link:hover {
+  color: var(--color-gold) !important;
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+#mainNav .navbar-nav > li.nav-item > a.nav-link.active {
+  border-bottom-color: transparent;
+}
+
+:is(a, button, summary):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+#mainNav .navbar-toggler:focus-visible,
+#mainNav a:focus-visible,
+.site-footer a:focus-visible,
+.academic-record footer a:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border-color: var(--color-border);
+}
+
+/* Map the older teaching, service and archive templates to the same paper and ink. */
+.academic-record {
+  background-color: var(--bg-body);
+  color: var(--color-text);
+}
+
+.academic-record .bg-dark,
+.academic-record .contact-section {
+  background-color: var(--bg-body) !important;
+}
+
+.academic-record .bg-dark.text-white,
+.academic-record .text-white-50,
+.academic-record .text-black-50,
+.academic-record .text-muted,
+.academic-record .projects-section td,
+.academic-record .projects-section th {
+  color: var(--color-muted) !important;
+}
+
+.academic-record .projects-section :is(li, td) span,
+.academic-record :is(h1, h2, h3, h4).text-white-50 {
+  color: var(--color-navy) !important;
+}
+
+.academic-record a {
+  color: var(--color-accent);
+}
+
+.academic-record .text-primary {
+  color: var(--color-petrol) !important;
+}
+
+.academic-record .text-secondary {
+  color: var(--color-accent) !important;
+}
+
+.academic-record a:hover,
+.academic-record a:focus {
+  color: var(--color-accent-hover);
+}
+
+/* Keep the Bootstrap navigation and image captions on their dark surfaces. */
+.academic-record #mainNav a,
+.academic-record a.portfolio-item,
+.academic-record .contact-section .social a {
+  color: var(--color-on-navy) !important;
+}
+
+.academic-record .portfolio-item .caption .caption-content {
+  padding: 0.5rem 0.75rem;
+  color: var(--color-on-navy);
+  background: var(--color-navy);
+}
+
+.academic-record .portfolio-box .portfolio-box-caption,
+.academic-record .portfolio-item:hover .caption {
+  color: var(--color-on-navy);
+  background-color: var(--color-navy);
+}
+
+.academic-record .contact-section .social a,
+.academic-record footer.bg-black {
+  background-color: var(--color-navy) !important;
+  color: var(--color-on-navy) !important;
+}
+
+.academic-record .contact-section .card,
+.academic-record .contact-section .card hr,
+.academic-record .projects-section .featured-text {
+  border-color: var(--color-petrol);
+}
